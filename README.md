@@ -1,1 +1,1 @@
-# Transformer - GPT-2
+# Transformer - GPT2
